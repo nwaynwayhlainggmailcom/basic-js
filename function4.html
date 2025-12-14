@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //both are same
+        var person={}; // obj become from hash literal object
+       // var student=new Object(); // obj become from object constructor  
+        
+        //first way
+        person.firstName="John";
+        person.lastName="Doe";
+       
+        person.showInfo=function(){
+            console.log(`${this.firstName} ${this.lastName}`);
+        }
+        person.showInfo();
+
+        var student={
+            firstName:"John",
+            lastName:"Doe",
+            showInfo:function(){
+                console.log(`${this.firstName} ${this.lastName}`);
+            },
+            saySomething:doSomething
+        }
+        function doSomething(s){
+            console.log(s);
+        }
+        student.showInfo();
+        student.saySomething("Life is good");
+
+
+        class A{
+            name="John Doe";
+            showInfo(){
+                console.log(`${this.name}`);
+            }
+        }
+        var obj=new A();
+        obj.showInfo();
+
+        
+        console.dir(Window)
+
+    </script>
+</body>
+</html>

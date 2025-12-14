@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        class MyClass{
+            name="John Doe";
+           /* constructor(){
+                self=this;
+                setTimeout(function(){      // funcction()=obj,so cannot use this.name
+                    console.log('Name:',self.name);
+                },2000);
+
+                
+            }*/
+             constructor(){
+                
+                setTimeout(() => {     // no obj using this fat arrow () =>
+                    console.log('Name:',this.name);
+                },2000);
+            }
+        }
+        var obj=new MyClass();
+    </script>
+</body>
+</html>

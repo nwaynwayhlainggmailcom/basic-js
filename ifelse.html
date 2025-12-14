@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var age=20;
+        var isAdult=(age>=18)?true:false;
+        console.log(`isAdult : ${isAdult}`);
+
+        var date=new Date();
+        var currentTime=date.getTime();
+        if(currentTime<12){
+            console.log('Good Morning');
+        }
+        else if(currentTime>12 && currentTime<18){
+            console.log('Good Afternoon');
+        }
+        else{
+            console.log('Good Night');
+        }
+    </script>
+</body>
+</html>

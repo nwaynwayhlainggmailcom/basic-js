@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+        var says=new Function('s','console.log(s)');  // not use today
+        var add=new Function('a','b','return a+b');
+
+        //nested function(inner function)
+        function a(){
+            function b(){
+                function c(){
+                    
+                }
+            }
+        }
+
+        function doSomething(s){
+            console.log(s);
+        }
+
+
+        //annonymous function 
+        //function obj ko directly put into a variable
+        //1.old
+        // used to connect with hash literal
+        var saySomething=function(s){
+            console.log(s);
+        }
+
+        //2.new
+        //used to 
+        var sayOtherthing=(s)=>{
+            console.log(s);
+        }
+
+
+
+        // function innovaction
+        //1
+        says("life is beautiful");
+        var result=add(10,20);
+        console.log(result);
+        //2
+        doSomething("Life is good");
+        //3
+        saySomething("Life is good");
+        //4
+        sayOtherthing("Life is good");
+    </script>
+</body>
+</html>

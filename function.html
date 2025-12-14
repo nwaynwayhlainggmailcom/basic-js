@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+        function saySomething(){
+            return "hello";
+        }
+        var mysayings=saySomething;
+        console.log(mysayings());
+
+        function doSomething(){
+            console.log('I am doing something');
+        }
+        var test1=doSomething;
+        test1("hello");
+
+        function greet(name){
+           // console.log('Hello ${name}');
+           return `Hello ${name}`;
+        }
+        var message=greet('John Doe');
+        console.log(message);
+    </script>
+</body>
+</html>

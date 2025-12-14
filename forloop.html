@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        
+        for(var i=0;i<10;i++){
+            console.log(i);
+        }
+
+
+        var fruits=["apple","banana","mango"]
+        for(var fruit in fruits){
+            console.log(`${(parseInt(fruit)+1)} : ${fruits[fruit]}`); //console.log('${fruit +1} : ${fruits[fruit]}'); //console.log(fruit,fruits[fruit]);
+        }
+        fruits.forEach((fruit,index)=>{
+            console.log(`${index+1} : ${fruit}`);
+
+        });
+
+        var student={
+            name:"John Doe",
+            age:30,
+            accupation:"Developer"
+        }
+        for(var key in student){
+            console.log(`${key} : ${student[key]}`);
+        }
+    </script>
+</body>
+</html>

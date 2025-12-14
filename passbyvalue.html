@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var num=10;
+        function test(s){
+            s=1000;
+        }
+        console.log("before test:",num); //10
+        test(num);
+        console.log("after test:",num); //10 cuz premetive type pass by value
+    </script>
+</body>
+</html>
